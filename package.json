@@ -1,0 +1,20 @@
+{
+  "name": "moon-network-diag-bot",
+  "version": "1.0.0",
+  "description": "Telegram Bot (Vercel) for Network & DNS Diagnostics, Subdomain Discovery, and Cloudflare Anycast IP/Port Latency Testing",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "setup-webhook": "node scripts/setupWebhook.js"
+  },
+  "keywords": [
+    "telegram-bot",
+    "vercel",
+    "network-diagnostics",
+    "subdomain-finder",
+    "cloudflare-latency"
+  ]
+}

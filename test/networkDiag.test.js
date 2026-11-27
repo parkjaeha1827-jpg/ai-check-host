@@ -84,7 +84,11 @@ test('diagnoseDomain filters allowed HTTP statuses (200/301/302/403) and separat
     throw new Error('ECONNREFUSED');
   };
 
-  const report = await diagnoseDomain('example.com', { fetchImpl: mockFetch, httpTimeoutMs: 500 });
+  const report = await diagnoseDomain('example.com', {
+    fetchImpl: mockFetch,
+    httpTimeoutMs: 500,
+    skipDnsPrefilter: true,
+  });
   assert.equal(report.domain, 'example.com');
   assert.equal(report.crtShOk, true);
   assert.equal(report.activeCount, 4);
